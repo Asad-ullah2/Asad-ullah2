@@ -15,7 +15,7 @@ I work with SAP SuccessFactors reporting and build practical projects across dat
 
 ## Selected engineering projects
 
-- [**Double Deep Q-Learning energy management for hydrogen fuel cell vehicles**](https://asad-ullah-academic-portfolio.netlify.app/project-rl-ems) — Compared with rule-based control, the controller reduced hydrogen use by 38–40% and state-of-charge deviation by 53.3% over a 1,368-second urban drive cycle.
+- [**Double Deep Q-Learning energy management for hydrogen fuel cell vehicles**](https://github.com/Asad-ullah2/DDQL-FCHEV-Energy-Management) — MATLAB/Simulink repository with source code, training and evaluation models, trained agents, and saved results. The [portfolio project page](https://asad-ullah-academic-portfolio.netlify.app/project-rl-ems) reports 38–40% lower hydrogen use and 53.3% lower state-of-charge deviation over a 1,368-second urban drive cycle.
 - [**Q-learning energy management for fuel cell vehicles**](https://asad-ullah-academic-portfolio.netlify.app/project-minor-qlearning) — Improved energy-management efficiency from 85.7% to 88.6% and lowered peak fuel-cell power from 3.4 kW to 2.7 kW.
 - [**Grid-connected solar PV with battery storage**](https://asad-ullah-academic-portfolio.netlify.app/project-solar-pv) — MATLAB/Simulink study of PV generation, DC-link behaviour, and coordinated battery and supercapacitor storage.
 - [**Fuel cell hybrid electric rickshaw**](https://ieeexplore.ieee.org/abstract/document/11400246) — Co-authored conference paper presented at IEEE DELCON 2025 on a PEM fuel-cell and battery design for urban mobility.
